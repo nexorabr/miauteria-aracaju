@@ -1,0 +1,86 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Miauteria | Cafeteria em Aracaju</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Gloock&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--v:#27301a;--v2:#34401f;--am:#f2b84b;--cr:#f6edd9;--tx:#2a2216;--te:#a8461f}
+*{box-sizing:border-box}html,body{overflow-x:clip;margin:0}
+body{font:17px/1.55 Outfit,sans-serif;color:var(--tx);background:var(--cr)}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:Gloock,serif;font-weight:400;line-height:1.08;margin:0}
+.w{padding:72px 22px;max-width:1100px;margin:0 auto}
+.dark{background:var(--v);color:var(--cr)}.dark .k{color:var(--am)}
+.k{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--te);font-weight:600;margin:0 0 14px}
+h2{font-size:clamp(34px,8vw,56px);margin-bottom:22px}
+.btn{display:inline-block;background:var(--am);color:#27301a;font-weight:600;padding:15px 24px;border-radius:6px;text-decoration:none}
+.btn.o{background:none;border:2px solid var(--cr);color:var(--cr)}
+.topo{background:var(--v);color:var(--cr)}
+.topo .pic{aspect-ratio:4/3.2;overflow:hidden}.topo img{width:100%;height:100%;object-fit:cover}
+.topo .t{padding:36px 22px 56px;max-width:1100px;margin:auto}
+.topo h1{font-size:clamp(48px,13vw,92px);color:var(--am);margin-bottom:16px}
+.topo p{font-size:19px;max-width:520px;margin:0 0 26px}.topo .bs{display:flex;gap:12px;flex-wrap:wrap}
+.nota{background:var(--am);color:#27301a;text-align:center;padding:18px 22px;font-weight:600}
+.cards{display:grid;grid-template-columns:minmax(0,1fr);gap:40px}
+.card .pic{aspect-ratio:1/1;overflow:hidden;border-radius:4px}.card img{width:100%;height:100%;object-fit:cover}
+.card h3{font-size:32px;margin:18px 0 6px}.card p{margin:0 0 14px}
+.card a{color:var(--te);font-weight:600}
+.frase{font-family:Gloock,serif;font-size:clamp(30px,7.5vw,52px);line-height:1.15;margin:0}
+.loja{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}.loja img{width:100%;border-radius:4px}
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.gal img{width:100%;aspect-ratio:1/1;object-fit:cover}.gal .l{grid-column:1/-1;aspect-ratio:16/10}
+.dep{margin:0 0 34px;padding-left:18px;border-left:4px solid var(--am)}.dep p{margin:0 0 8px;font-size:18px}.dep cite{font-style:normal;color:var(--am);font-weight:600;font-size:14px}
+form fieldset{border:0;padding:0;margin:0 0 18px;display:grid;gap:10px}legend{font-family:Gloock,serif;font-size:26px;margin-bottom:12px}
+form label{display:block}form fieldset label{padding:14px 16px;border:2px solid #cbbd9b;border-radius:6px;background:#fff9ea}
+form label:has(input[type=checkbox]:checked){background:var(--v);color:var(--cr);border-color:var(--v)}label:has(:focus-visible){outline:3px solid var(--te)}
+form input[type=text]{width:100%;padding:14px;border:2px solid #cbbd9b;border-radius:6px;font:inherit;margin-top:6px}
+[data-msg]{background:#fff9ea;padding:14px;border-radius:6px;font-size:15px}
+details{border-bottom:1px solid #cbbd9b;padding:16px 0}summary{font-weight:600;cursor:pointer}details p{margin:10px 0 0}
+.hor{list-style:none;padding:0;margin:0 0 18px}.hor li{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid #4a5733}
+footer{background:#1b2112;color:var(--cr);padding:34px 22px 110px;text-align:center;font-size:14px}
+#fixo{position:fixed;left:14px;right:14px;bottom:14px;transform:translateY(170%);transition:transform .3s;z-index:9;text-align:center}
+#fixo.on{transform:none}
+@media(min-width:760px){.topo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:640px}.topo .pic{aspect-ratio:auto;order:2}.topo .t{align-self:center}
+.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.loja{grid-template-columns:repeat(2,minmax(0,1fr));align-items:center}.gal{grid-template-columns:repeat(3,minmax(0,1fr))}#fixo{display:none}}
+</style></head><body>
+<header class="topo"><div class="pic"><img src="img/topo.jpg" alt="Coxinha de gatinho no prato com a palavra miau" width="1200" height="900"></div>
+<div class="t"><h1 data-abre="0">Miauteria</h1><p data-abre="1">Coxinha em formato de gatinho, cappuccino e bebida com chantilly para a sua tarde em Aracaju.</p>
+<div class="bs" data-abre="2" data-cta-topo><a data-btn class="btn" href="#pedido">Monte o seu pedido</a><a data-btn class="btn o" href="#loja">Como chegar</a></div></div></header>
+<div class="nota">Nota 4,4 no Google, com 134 avaliações</div>
+
+<section class="w"><p class="k">O que sai da cozinha</p><h2>Para o café da tarde que merece uma foto</h2>
+<div class="cards">
+<article class="card" data-entra="foto"><div class="pic"><img src="img/coxinha.jpg" alt="Coxinha de gatinho" width="800" height="800" loading="lazy"></div><h3>Coxinha de gatinho</h3><p>A coxinha com orelhinhas, que chega ao prato com o seu miau escrito.</p><a href="https://wa.me/5579991048795?text=Oi%2C%20Miauteria!%20Vim%20pelo%20site%20e%20quero%20saber%20da%20coxinha%20de%20gatinho." target="_blank" rel="noopener">Pedir no WhatsApp</a></article>
+<article class="card" data-entra="foto"><div class="pic"><img src="img/cappuccino.jpg" alt="Cappuccino" width="800" height="800" loading="lazy"></div><h3>Cappuccino</h3><p>Para tomar devagar, de preferência com a coxinha ao lado.</p><a href="https://wa.me/5579991048795?text=Oi%2C%20Miauteria!%20Vim%20pelo%20site%20e%20quero%20saber%20do%20cappuccino." target="_blank" rel="noopener">Pedir no WhatsApp</a></article>
+<article class="card" data-entra="foto"><div class="pic"><img src="img/chocolate.jpg" alt="Bebida com chantilly com chantilly" width="800" height="800" loading="lazy"></div><h3>Bebida com chantilly</h3><p>Chantilly por cima e cacau polvilhado, para os dias de chuva.</p><a href="https://wa.me/5579991048795?text=Oi%2C%20Miauteria!%20Vim%20pelo%20site%20e%20quero%20saber%20do%20bebida%20com%20chantilly." target="_blank" rel="noopener">Pedir no WhatsApp</a></article>
+<article class="card" data-entra="foto"><div class="pic"><img src="img/salgados.jpg" alt="Prato de salgados" width="800" height="800" loading="lazy"></div><h3>Salgados</h3><p>Para dividir na mesa com quem você trouxe.</p><a href="https://wa.me/5579991048795?text=Oi%2C%20Miauteria!%20Vim%20pelo%20site%20e%20quero%20saber%20dos%20salgados." target="_blank" rel="noopener">Pedir no WhatsApp</a></article>
+</div></section>
+
+<section class="dark"><div class="w"><p class="frase" data-palavras>Aqui o café vem com gatinho, no prato e na casa.</p></div></section>
+
+<section class="w" id="loja"><div class="loja"><div data-entra="foto"><div class="pic"><img src="img/fachada.jpg" alt="Fachada da Miauteria" width="900" height="1200" loading="lazy"></div></div>
+<div><p class="k">A casa</p><h2>Onde fica a Miauteria</h2><p>Avenida Doutor Edelzio Vieira de Melo, 1337, no Pereira Lobo, em Aracaju. Segundo quem foi, o lugar é aconchegante, e os gatos ficam em um espaço separado da cafeteria, de fácil acesso.</p><p><a data-btn class="btn" href="https://maps.google.com/?cid=8751205606159868710" target="_blank" rel="noopener">Abrir no mapa</a></p></div></div></section>
+
+<section class="w" style="padding-top:0"><p class="k">Galeria</p><h2>Um cantinho de cada detalhe</h2>
+<div class="gal"><img class="l" src="img/mural.jpg" alt="Mural de gatos na parede" loading="lazy"><img src="img/prato.jpg" alt="Prato da casa" loading="lazy"><img src="img/g4.jpg" alt="Coxinha de gatinho" loading="lazy"><img src="img/g5.jpg" alt="Bebida com chantilly na mesa" loading="lazy"><img src="img/cappuccino.jpg" alt="Cappuccino" loading="lazy"></div></section>
+
+<section class="dark"><div class="w"><p class="k">Quem deu 5 estrelas</p><h2>O que dizem no Google</h2>
+<blockquote class="dep" style="margin-left:0"><p>Lugar excelente para tomar um café e passar a tarde, principalmente aos amantes de gato. Estes ficam em um espaço separado da cafeteria, mas rapidamente acessível. Neste local também há uma loja de itens e lembranças na temática de gatos, assim como também a venda de quadros pintados a mão seguindo a mesma temática. Importante também ressaltar a boa qualidade do atendimento, comida e cafés.</p><cite>Clayton S., no Google</cite></blockquote>
+<blockquote class="dep" style="margin-left:0"><p>O lugar é super aconchegante de fato. Música legal, comida gostosa e bom atendimento. Os preços estão na faixa das cafeterias de Aju, então sem muitas surpresas.<br>Para ter acesso aos gatinhos, é preciso pagar uma taxinha e existe um lugar espefico para eles.<br>Ademais, toda a experiência foi muito boa, realmente é um lugar muito acolhedor e espero retornar logo mais.</p><cite>Luíza R., no Google</cite></blockquote></div></section>
+
+<section class="w" id="pedido"><p class="k">Pedido</p><h2>Monte o seu pedido</h2>
+<form data-pedido="5579991048795" data-oi="Oi, Miauteria! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+<fieldset><legend>O que vai hoje?</legend><label><input type="checkbox" value="coxinha de gatinho" checked>Coxinha de gatinho</label><label><input type="checkbox" value="cappuccino">Cappuccino</label><label><input type="checkbox" value="bebida com chantilly">Bebida com chantilly</label><label><input type="checkbox" value="salgados">Salgados</label></fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+<p data-msg aria-live="polite">Oi, Miauteria! Vim pelo site e quero fazer um pedido.</p><p><a data-btn data-envia class="btn" href="https://wa.me/5579991048795" target="_blank" rel="noopener">Enviar no WhatsApp</a></p></form></section>
+
+<section class="w" style="padding-top:0"><p class="k">Dúvidas</p><h2>Antes de ir</h2>
+<details><summary>Como faço o pedido?</summary><p>Marque o que quer acima e envie pelo WhatsApp. A mensagem já vai pronta.</p></details>
+<details><summary>Quanto custa?</summary><p>Pergunte no WhatsApp, a casa passa os valores na conversa.</p></details>
+<details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+<details><summary>Posso ver os gatinhos?</summary><p>Segundo avaliações, há um espaço separado para eles, com uma taxinha de acesso. Confirme no WhatsApp.</p></details>
+<details><summary>Dá para ir aí?</summary><p>Sim: Avenida Doutor Edelzio Vieira de Melo, 1337, Pereira Lobo, Aracaju.</p></details></section>
+
+<section class="dark"><div class="w"><p class="k">Horário</p><h2>Quando abre</h2><ul class="hor"><li><span>Segunda</span><span>Fechado</span></li><li><span>Terça a sábado</span><span>14h às 20h</span></li><li><span>Domingo</span><span>15h às 20h</span></li></ul><a data-btn class="btn" href="https://wa.me/5579991048795" target="_blank" rel="noopener">Chamar no WhatsApp</a></div></section>
+<footer>Miauteria · Av. Dr. Edelzio Vieira de Melo, 1337 · Pereira Lobo, Aracaju</footer>
+<a id="fixo" data-btn class="btn" href="#pedido">Monte o seu pedido</a>
+<script>addEventListener('scroll',()=>document.getElementById('fixo').classList.toggle('on',scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script></body></html>
